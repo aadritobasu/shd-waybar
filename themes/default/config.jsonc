@@ -39,6 +39,7 @@
     "tooltip": false,
     "format": "{:%H:%M  -  %A, %d/%m/%y}",
     "interval": 1,
+    "on-click": "python ~/.config/hypr/scripts/music.py --toggle",
   },
 
   "network": {

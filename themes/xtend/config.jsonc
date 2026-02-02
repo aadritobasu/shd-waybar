@@ -1,10 +1,10 @@
 {
   "layer": "top",
   "position": "bottom",
-  "margin-left": 0,
-  "margin-right": 0,
+  "margin-left": 15,
+  "margin-right": 15,
   "margin-top": -8,
-  "margin-bottom": -1,
+  "margin-bottom": 3,
   "modules-left": ["hyprland/workspaces"],
 
   "modules-center": ["custom/mpd-prev", "mpd", "custom/mpd-next"],
@@ -14,7 +14,6 @@
     "clock",
     "network",
     "pulseaudio",
-
     "custom/notification",
     "custom/power",
   ],
@@ -39,8 +38,9 @@
   "clock": {
     "timezone": "Asia/Kolkata",
     "tooltip": false,
-    "format": "{:%H:%M}",
+    "format": "   {:%H:%M}",
     "interval": 1,
+    "on-click": "python ~/.config/hypr/scripts/music.py --toggle",
   },
 
   "network": {

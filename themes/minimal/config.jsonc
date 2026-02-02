@@ -39,7 +39,8 @@
     "timezone": "Asia/Kolkata",
     "tooltip": false,
     "format": "{:%H:%M}",
-    "interval": 1
+    "interval": 1,
+    "on-click": "python ~/.config/hypr/scripts/music.py --toggle",
   },
 
   "network": {

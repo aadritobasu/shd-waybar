@@ -57,14 +57,14 @@
 
 #workspaces button.active {
   background-color: @primary;
-  color: @scrim;
+  color: @surface;
   padding: 0.3rem 1rem;
   min-width: 35px;
 }
 
 #workspaces button:hover {
   background-color: @tertiary;
-  color: @scrim;
+  color: @surface;
   min-width: 35px;
 }
 

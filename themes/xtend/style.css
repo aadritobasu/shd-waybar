@@ -12,11 +12,22 @@
 /* --- Waybar Container --- */
 #waybar {
   background: alpha(@surface,1);
-  border-radius: 0px;
+  border-radius: 20px;
   margin: 0px;
   font-weight: 500;
 }
-
+.modules-left{
+  border-radius: 20px;
+ background: alpha(@surface_container_low,1);
+}
+.modules-center{
+  border-radius: 20px;
+ background: alpha(@surface_container_low,1);
+}
+.modules-right{
+  border-radius: 20px;
+ background: alpha(@surface_container_low,1);
+}
 /* --- Left Modules (Individual, Fully Rounded Blocks - With Horizontal Spacing & Simple Hover) --- */
 #workspaces {
   padding: 0.3rem 0.7rem;
@@ -44,7 +55,7 @@
 }
 
 #workspaces button {
-  color: @surface_container_highest;
+  color: @outline_variant;
   border-radius: 20px; /* Workspaces buttons are always rounded */
   padding: 0.3rem 0.5rem;
   margin: 0px 3px;
